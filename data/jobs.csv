@@ -1,8 +1,23 @@
 source,search_keyword,title,company,location,date_posted,url,first_seen
+linkedin,Data Analyst Retail,Forecaster - CDI - H/F,Lagardère Travel Retail,"Levallois-Perret, Île-de-France, France",2026-11-28,https://www.linkedin.com/jobs/view/4459164396,2026-11-28
+linkedin,Prévision des ventes,Architecte Avant-vente Microsoft D365 Business Central,Prodware,"Paris, Île-de-France, France",2026-11-28,https://www.linkedin.com/jobs/view/4443913986,2026-11-28
+indeed,Prévision des ventes,BUSINESS DEVELOPPER / ACCOUNT EXECUTIVE IAM (F/H),Nexpublica,"Clichy, A8, France",2026-11-28,https://fr.indeed.com/viewjob?jk=bfd2a4e0eef2312f,2026-11-28
+hellowork,Demand Planner,CDD - Business Analyst H/F - Hermès,,Pantin - 93,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85974904.html,2026-11-28
+hellowork,Prévision des ventes,Gestionnaire Approvisionnements H/F - Randstad,,Villepinte - 93,2026-11-28,https://www.hellowork.com/fr-fr/emplois/84877975.html,2026-11-28
+hellowork,Prévision des ventes,Assistant·e Retail Merchandiser - Stage Janvier 2027 H/F - Etam,,Clichy - 92,2026-11-28,https://www.hellowork.com/fr-fr/emplois/84902674.html,2026-11-28
+hellowork,Prévision des ventes,Ingenieur Commercial Modernisation Hf H/F - HC Resources,,Villeneuve-la-Garenne - 92,2026-11-28,https://www.hellowork.com/fr-fr/emplois/84890521.html,2026-11-28
+hellowork,Prévision des ventes,Business Developer Senior Design & Build - CDI H/F - Deskeo,,Paris 9e - 75,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85954514.html,2026-11-28
+hellowork,Prévision des ventes,Responsable Commercial France Foton H/F - Michael Page,,Roissy-en-France - 95,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85948443.html,2026-11-28
+hellowork,Prévision des ventes,Business Analyst Sales Force Effectiveness Sfe CDI - Paris la Défense H/F - Viatris,,Paris - 75,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85947977.html,2026-11-28
+hellowork,Prévision des ventes,Super recruteur,,Clamart - 92,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85944940.html,2026-11-28
+hellowork,Prévision des ventes,Super recruteur,,Île-de-France,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85944872.html,2026-11-28
+hellowork,Demand Planner,Expert Logistique - Bilingue Anglais H/F - Dekra Personnel,,Saint-Ouen-sur-Seine - 93,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85959036.html,2026-11-28
+hellowork,Contrôleur de gestion retail,Contrôleur Financier Retail H/F -,,Massy - 91,2026-11-28,https://www.hellowork.com/fr-fr/emplois/85977673.html,2026-11-28
+hellowork,Contrôleur de gestion retail,Contrôleur de Gestion Senior Alimentaire H/F - Keyman,,Paris - 75,2026-11-28,https://www.hellowork.com/fr-fr/emplois/71664462.html,2026-11-28
 linkedin,Data Analyst Retail,Lead Analyste Data Marketing - CRM - CDI (H/F/X),Veepee,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4475938387,2026-10-24
 linkedin,Demand Planner,Business planner (F/H),Louis Vuitton,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495812438,2026-11-27
-linkedin,Demand Planner,Global Buying Specialist (H/F),Lacoste,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495589807,2026-11-27
-linkedin,Demand Planner,Sales Operations Specialist F/M,Omoda | Jaecoo France,"Courbevoie, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495098748,2026-11-27
+linkedin,Data Analyst Retail,Global Buying Specialist (H/F),Lacoste,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495589807,2026-11-27
+linkedin,Prévision des ventes,Sales Operations Specialist F/M,Omoda | Jaecoo France,"Courbevoie, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495098748,2026-11-27
 linkedin,Prévision des ventes,Pre-Sales / Sales Engineer,Alan,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495807389,2026-11-27
 linkedin,Prévision des ventes,Expert Commercial Technique Paris,FEELBAT,Greater Paris Metropolitan Region,2026-11-27,https://www.linkedin.com/jobs/view/4493885370,2026-11-27
 linkedin,Prévision des ventes,Technico-commercial Itinérant Junior F/H,KEYENCE CORPORATION,"Bois-Colombes, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495095732,2026-11-27
@@ -41,17 +56,37 @@ hellowork,Prévision des ventes,Responsable de Site Fruits et Légumes H/F - Gro
 hellowork,Prévision des ventes,Planificateur de Production H/F - L'Industrie recrute,,Bondoufle - 91,2026-11-27,https://www.hellowork.com/fr-fr/emplois/84846020.html,2026-11-27
 hellowork,Prévision des ventes,Super recruteur,,Paris - 75,2026-11-27,https://www.hellowork.com/fr-fr/emplois/85913271.html,2026-11-27
 hellowork,Contrôleur de gestion retail,Contrôleur de Gestion Retail et Digital - CDI H/F - Celio,,Saint-Ouen-sur-Seine - 93,2026-11-27,https://www.hellowork.com/fr-fr/emplois/85925945.html,2026-11-27
+hellowork,Prévision des ventes,Directeur Commercial Dispositifs Medicaux H/F - Expanscience,,Paris - 75,2026-11-27,https://www.hellowork.com/fr-fr/emplois/85911308.html,2026-11-26
+linkedin,Data Analyst Retail,Analyste commercial/Analyste commerciale,Lazartigue Paris,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4494213545,2026-11-28
+linkedin,Data Analyst Retail,CDD - Business Analyst (H/F),Hermès,"Pantin, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495321562,2026-11-28
+linkedin,Data Analyst Retail,Data Analyst,Zentiva,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495892393,2026-11-28
+linkedin,Data Analyst Retail,Analyste Référentiel - logistique (F/H) en CDD,Carrefour,"Massy, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4494219070,2026-11-28
+linkedin,Data Analyst Retail,Data analyst Alteryx / PowerBI données ESG H/F,NEXTON,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495095545,2026-11-28
+linkedin,Data Analyst Retail,DATA ANALYST SENIOR ASSURANCES – PILOTAGE DE LA PERFORMANCE,Groupe Macsf,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4472147125,2026-11-28
+linkedin,Data Analyst Retail,"Capacity Planning Analyst, EU AMZL UTR Productivity",Amazon,"Clichy, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495855208,2026-11-28
+linkedin,Data Analyst Retail,Data Analyst/Contrôleur Financier,SQUAD Group,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495312165,2026-11-28
+linkedin,Data Analyst Retail,Stage - Assistant(e) Performance & Operations Retail (F/H),GIVENCHY,"Paris, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4488085268,2026-11-28
+linkedin,Prévision des ventes,Technico-commercial,Diehl Metering,"Nanterre, Île-de-France, France",2026-11-27,https://www.linkedin.com/jobs/view/4495317422,2026-11-28
+indeed,Data Analyst Retail,Data Analyst Senior BigQuery,Craftman data,"Massy, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=13b4f7e646467111,2026-11-28
+indeed,Prévision des ventes,Distribution Planner Junior,CABAIA,"Paris, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=f428f4591542cdcc,2026-11-28
+indeed,Prévision des ventes,"Responsable d'Equipe Clients Nationaux, Hors Domicile, CDI, H/F",PepsiCo,"Colombes, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=80c202ab35606f9a,2026-11-28
+indeed,Prévision des ventes,Compte Clé Régional Galec F/H,The HEINEKEN Company,"Rueil-Malmaison, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=65eaca9bad9af6bf,2026-11-28
+indeed,Prévision des ventes,CDD - Business Analyst (H/F),Hermès,"Pantin, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=5d2d8a3ad5306fc2,2026-11-28
+indeed,Prévision des ventes,Business Analyst Sales Force Effectiveness (SFE) H/F CDI – Paris La Défense,Viatris,"Paris, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=984565c4909c2ac8,2026-11-28
+indeed,Prévision des ventes,Responsable Développement Commercial en Restauration d'Entreprise,Compass Group,"Malakoff, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=3401f8da1e4e16eb,2026-11-28
+indeed,Prévision des ventes,Stage Assistant Chef de Projet IT / Data H/F,Groupement Mousquetaires,"Châtillon, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=a5a0d3b4bdcd75ae,2026-11-28
+indeed,Contrôleur de gestion retail,Référent technique F/H,SoCoo’c,"Herblay, A8, France",2026-11-27,https://fr.indeed.com/viewjob?jk=2f679db9ba1276c1,2026-11-28
 linkedin,Prévision des ventes,Rep Inside Sales II,Donaldson,"Vigny, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4494161299,2026-11-25
 linkedin,Data Analyst Retail,Merchandising Data Analyst,HADDAD BRANDS EUROPE,"St.-Denis, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495011419,2026-11-26
-linkedin,Contrôleur de gestion retail,Store Operations Specialist H/F,Sunglass Hut,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4493813448,2026-11-26
+linkedin,Data Analyst Retail,Store Operations Specialist H/F,Sunglass Hut,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4493813448,2026-11-26
 linkedin,Data Analyst Retail,Data Specialist (H/F),BYD EUROPE,"Courbevoie, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4493480010,2026-11-26
-linkedin,Demand Planner,Business Planner - Digital,HADDAD BRANDS EUROPE,"St.-Denis, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495011414,2026-11-26
+linkedin,Data Analyst Retail,Business Planner - Digital,HADDAD BRANDS EUROPE,"St.-Denis, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495011414,2026-11-26
 linkedin,Data Analyst Retail,Senior Data Analyst,Skello,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4440945326,2026-11-26
 linkedin,Data Analyst Retail,Alternance - Data Analyst Assistant H/F - Septembre 2026,Shiseido,"Neuilly-sur-Seine, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4383547484,2026-11-26
 linkedin,Data Analyst Retail,"Manager, Market Expert",BIC,"Clichy, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495010779,2026-11-26
 linkedin,Prévision des ventes,Avant-Vente Sage,Prodware,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495283344,2026-11-26
 linkedin,Prévision des ventes,Commercial,Ecocuisine montevrain,"Montévrain, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495283417,2026-11-26
-linkedin,Demand Planner,Business Planning & Commercial Assistant,HADDAD BRANDS EUROPE,"St.-Denis, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495010467,2026-11-26
+linkedin,Prévision des ventes,Business Planning & Commercial Assistant,HADDAD BRANDS EUROPE,"St.-Denis, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495010467,2026-11-26
 linkedin,Prévision des ventes,Concepteur (vendeur) cuisine F/H/X,BUT,"Dreux, Centre-Val de Loire, France",2026-11-26,https://www.linkedin.com/jobs/view/4495510150,2026-11-26
 linkedin,Demand Planner,Responsable Supply Planning & Demand Planning - Adjoint Supply Chain (H/F),Lynxeo,"Draveil, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495295950,2026-11-26
 linkedin,Demand Planner,CDI - Responsable Planification (H/F),Hermès,"Pantin, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4433255264,2026-11-26
@@ -88,11 +123,10 @@ hellowork,Contrôleur de gestion retail,Business Planner H/F - Louis Vuitton,,Pa
 hellowork,Contrôleur de gestion retail,Stage - Assistant Business Analyst Retail France H/F - Christian Dior,,Neuilly-sur-Seine - 92,2026-11-26,https://www.hellowork.com/fr-fr/emplois/85890714.html,2026-11-26
 hellowork,Contrôleur de gestion retail,Assistant Business Analyst - Stage H/F - Christian Dior Couture,,Paris - 75,2026-11-26,https://www.hellowork.com/fr-fr/emplois/85890702.html,2026-11-26
 hellowork,Contrôleur de gestion retail,CDI - Contrôleur de Gestion Senior G&A & Frais Centraux H/F - Christian Dior Couture,,Paris - 75,2026-11-26,https://www.hellowork.com/fr-fr/emplois/85890623.html,2026-11-26
-hellowork,Prévision des ventes,Directeur Commercial Dispositifs Medicaux H/F - Expanscience,,Paris - 75,2026-11-26,https://www.hellowork.com/fr-fr/emplois/85911308.html,2026-11-26
-linkedin,Contrôleur de gestion retail,Retail Performance Coordinator – Europe,Zimmermann,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495045742,2026-11-27
+linkedin,Data Analyst Retail,Retail Performance Coordinator – Europe,Zimmermann,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495045742,2026-11-27
 linkedin,Data Analyst Retail,Data Analyst Senior BigQuery (H/F),DGTL Performance,"Massy, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495569030,2026-11-27
-linkedin,Demand Planner,Sales Business Operations Executive France,Apple,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4474960271,2026-11-27
-linkedin,Demand Planner,Permanent Contract – Forecast Manager – Fragrance & Beauty – CHANEL Europe – M/F/D,CHANEL,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4478800274,2026-11-27
+linkedin,Data Analyst Retail,Sales Business Operations Executive France,Apple,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4474960271,2026-11-27
+linkedin,Data Analyst Retail,Permanent Contract – Forecast Manager – Fragrance & Beauty – CHANEL Europe – M/F/D,CHANEL,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4478800274,2026-11-27
 linkedin,Prévision des ventes,Regional Sales Director / Responsable Commercial·e Régional·e - SaaS,Vizzia,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495514699,2026-11-27
 linkedin,Prévision des ventes,Ingénieur Technico-Commercial,Elveflow Microfluidics | an Elvesys brand,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495049578,2026-11-27
 linkedin,Prévision des ventes,Vendeur-Concepteur SoCoo'c F/H,SoCoo'c (Sté FOURNIER),"Claye-Souilly, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4493845251,2026-11-27
@@ -102,7 +136,7 @@ linkedin,Prévision des ventes,Enterprise Core Sales Engineer - France,Samsara,"
 linkedin,Demand Planner,Coordinateur Supply Chain et ADV H/F,Talents ADV-Supply,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495049231,2026-11-27
 linkedin,Contrôleur de gestion retail,Customer Development Finance Partner,Colgate-Palmolive,"Colombes, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4460614009,2026-11-27
 indeed,Data Analyst Retail,Junior FP&A Analyst,Sonepar HQ,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=64b3c1d8d6e6a98c,2026-11-27
-indeed,Data Analyst Retail,Chef de ¨Projets IT (F/H),Groupe BPCE,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=8ba7f4f1a5567de1,2026-11-27
+indeed,Data Analyst Retail,Chef de Projets IT (F/H),Groupe BPCE,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=8ba7f4f1a5567de1,2026-11-27
 indeed,Prévision des ventes,Head of Sales | Freelance | Part-time (1 à 2 jours/semaine) | FULL REMOTE,Standard Ecom,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=721796acb62471ae,2026-11-27
 indeed,Prévision des ventes,CRM Manager H/F,Arlettie,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=cc5dbb4101721114,2026-11-27
 indeed,Prévision des ventes,Commercial B2B junior H/F,Hirro,"Boulogne-Billancourt, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=45642fc2ad149453,2026-11-27
@@ -110,6 +144,9 @@ indeed,Prévision des ventes,Responsable commercial régional - h/f,Pommier,"Bea
 indeed,Prévision des ventes,RESPONSABLE SUPPLY CHAIN,TotalEnergies,"Persan, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=bd8d8973f6f67a32,2026-11-27
 indeed,Prévision des ventes,DIRECTEUR COMMERCIAL DISPOSITIFS MEDICAUX,Expanscience,"La Défense, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=3bff68f56332ac37,2026-11-27
 indeed,Prévision des ventes,Responsable B2B Sales & Business Development (H/F),Canon,"Paris, A8, France",2026-11-26,https://fr.indeed.com/viewjob?jk=efb87136bc6e130a,2026-11-27
+linkedin,Data Analyst Retail,Senior Data analyst / Data scientist,Oderis Consulting,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495020561,2026-11-28
+linkedin,Data Analyst Retail,Senior Analytics Engineer,Skello,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4487295438,2026-11-28
+linkedin,Data Analyst Retail,Business Analyst Data Product [Luxe-Retail] (H/F),Magellan,"Paris, Île-de-France, France",2026-11-26,https://www.linkedin.com/jobs/view/4495513916,2026-11-28
 linkedin,Contrôleur de gestion retail,Responsable de Secteur Alimentaire (F/H) - Hypermarché,Carrefour,"Montesson, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4488509726,2026-11-14
 linkedin,Data Analyst Retail,Client Insights Data Analyst (F/H),Louis Vuitton,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494614976,2026-11-25
 linkedin,Data Analyst Retail,CDI - Data Analyst CRM H/F/X,Groupe Clarins,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494491287,2026-11-25
@@ -117,8 +154,8 @@ linkedin,Data Analyst Retail,Business intelligence & insight analyst - Cosmétiq
 linkedin,Data Analyst Retail,Paris | Analyste Pricing H/F | CDI,MARIONNAUD,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4487040974,2026-11-25
 linkedin,Data Analyst Retail,KERING Senior CRM Value Analyst,Kering,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494604510,2026-11-25
 linkedin,Data Analyst Retail,Responsable Pricing & Business Analyst,Giphar,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494608179,2026-11-25
-linkedin,Demand Planner,Business Data Analyst (H/F),Lokad,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494491899,2026-11-25
-linkedin,Demand Planner,Demand Planning Senior Analyst Western Europe F/H,Barilla Group,"Boulogne-Billancourt, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494631048,2026-11-25
+linkedin,Data Analyst Retail,Business Data Analyst (H/F),Lokad,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494491899,2026-11-25
+linkedin,Data Analyst Retail,Demand Planning Senior Analyst Western Europe F/H,Barilla Group,"Boulogne-Billancourt, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494631048,2026-11-25
 linkedin,Data Analyst Retail,Data scientist - Recommerce - Causal inference (F/N/M),leboncoin,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4478789764,2026-11-25
 linkedin,Data Analyst Retail,Business Analyst Data Product [Luxe-Retail] (H/F),Magellan,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494491994,2026-11-25
 linkedin,Prévision des ventes,Principal Presales Consultant | Asset Information Management,AVEVA,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4418290217,2026-11-25
@@ -178,7 +215,7 @@ hellowork,Contrôleur de gestion retail,Super recruteur,,Clichy - 92,2026-11-25,
 linkedin,Demand Planner,Assistant.e Approvisionnement (H/F),Groupe Rand,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4477681406,2026-10-10
 linkedin,Data Analyst Retail,HR Retail Performance & Data Specialist,ZARA,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494940859,2026-11-26
 linkedin,Data Analyst Retail,Analytical Consultant (RtM) - Contrat CDD 12 mois - Secteur FMCG,NielsenIQ,"Bezons, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4477993301,2026-11-26
-linkedin,Contrôleur de gestion retail,CDI – Contrôleur.se de Gestion (F/H) - La Grande Epicerie de Paris,"GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine","Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494929559,2026-11-26
+linkedin,Data Analyst Retail,CDI – Contrôleur.se de Gestion (F/H) - La Grande Epicerie de Paris,"GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine","Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494929559,2026-11-26
 linkedin,Data Analyst Retail,CDI - Pricing & Marketing Analyst - F/H,CHANEL,"Neuilly-sur-Seine, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494915993,2026-11-26
 linkedin,Contrôleur de gestion retail,CDI – Contrôleur de Gestion Senior G&A & Frais Centraux (F/H/X),Christian Dior Couture,"Paris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4495223179,2026-11-26
 linkedin,Contrôleur de gestion retail,Retail Manager,La Vallée Village,"Serris, Île-de-France, France",2026-11-25,https://www.linkedin.com/jobs/view/4494697126,2026-11-26
@@ -280,6 +317,7 @@ indeed,Prévision des ventes,STAGE- Junior Business Development F/H,Outscale,"Sa
 indeed,Prévision des ventes,Alliance Manager Infrastructure,PRODWARE,"Paris, A8, France",2026-11-24,https://fr.indeed.com/viewjob?jk=d0a54196f767bb05,2026-11-25
 indeed,Prévision des ventes,Directeur de restaurant - Paul - Aéroport Orly,EXTIME FOOD & BEVERAGE PARIS,"Paray-Vieille-Poste, A8, France",2026-11-24,https://fr.indeed.com/viewjob?jk=56591765176bd981,2026-11-25
 indeed,Prévision des ventes,Un Consultant fonctionnel Infor M3 Senior sur Paris,Almatek,"Paris, A8, France",2026-11-24,https://fr.indeed.com/viewjob?jk=19e91196adec7621,2026-11-25
+hellowork,Demand Planner,Demand Planning Analyst H/F - Vaillant Group,,Fontenay-sous-Bois - 94,2026-11-24,https://www.hellowork.com/fr-fr/emplois/85789133.html,2026-11-23
 linkedin,Data Analyst Retail,"ANALYST, PERFORMANCE MANAGEMENT – BI & ANALYTICS (H/F)",Unibail-Rodamco-Westfield,"Paris, Île-de-France, France",2026-11-23,https://www.linkedin.com/jobs/view/4493624397,2026-11-23
 linkedin,Demand Planner,Analytics - Future Leaders Graduate Program,Picnic Technologies,"Paris, Île-de-France, France",2026-11-23,https://www.linkedin.com/jobs/view/4404312654,2026-11-23
 linkedin,Data Analyst Retail,Analytics & Category Manager – Marketplace française,KatchMe,"Paris, Île-de-France, France",2026-11-23,https://www.linkedin.com/jobs/view/4492614710,2026-11-23
@@ -302,7 +340,6 @@ indeed,Prévision des ventes,Business Development Manager - Food & Beverage Fran
 indeed,Prévision des ventes,Internship - Fund Operations Private Equity (H/F) - January 2027,TIKEHAU CAPITAL,"Paris, A8, France",2026-11-23,https://fr.indeed.com/viewjob?jk=50e4f80ef03bf94d,2026-11-23
 indeed,Prévision des ventes,Responsable Performance Commerciale Daflon (H/F),SERVIER,"Suresnes, A8, France",2026-11-23,https://fr.indeed.com/viewjob?jk=587773295fcf50cd,2026-11-23
 indeed,Prévision des ventes,Responsable Approvisionnement (PGC et Produits frais),houra,"Bussy-Saint-Georges, A8, France",2026-11-23,https://fr.indeed.com/viewjob?jk=269e73740c0638be,2026-11-23
-hellowork,Demand Planner,Demand Planning Analyst H/F - Vaillant Group,,Fontenay-sous-Bois - 94,2026-11-23,https://www.hellowork.com/fr-fr/emplois/85789133.html,2026-11-23
 hellowork,Demand Planner,CDD Chargé Prévision des Ventes H/F - Laboratoires Mayoly Spindler,,Rueil-Malmaison - 92,2026-11-23,https://www.hellowork.com/fr-fr/emplois/84746869.html,2026-11-23
 hellowork,Demand Planner,Responsable Prévision des Ventes H/F - Laboratoires Mayoly Spindler,,Rueil-Malmaison - 92,2026-11-23,https://www.hellowork.com/fr-fr/emplois/84746858.html,2026-11-23
 hellowork,Prévision des ventes,Super recruteur,,Beauchamp - 95,2026-11-23,https://www.hellowork.com/fr-fr/emplois/85787872.html,2026-11-23
@@ -864,107 +901,6 @@ indeed,Data Analyst Retail,Sales Analyst (Analyste des Ventes),Sony,"Puteaux, A8
 linkedin,Contrôleur de gestion retail,Moncler EMEA Regional Allocator F/M,BoF Careers,"Paris, Île-de-France, France",2026-11-14,https://www.linkedin.com/jobs/view/4489859342,2026-11-17
 hellowork,Demand Planner,S&Op - Demand Management Specialist H/F - Arabelle Solutions,,Nanterre - 92,2026-11-14,https://www.hellowork.com/fr-fr/emplois/85481997.html,2026-11-14
 indeed,Prévision des ventes,Software Engineer (M/F) - CDI - Paris,Wiremind,"Paris, A8, France",2026-11-14,https://fr.indeed.com/viewjob?jk=4d1f91d08fd880c4,2026-11-18
-linkedin,Data Analyst Retail,CDI - Tracking & E-commerce Analytics Specialist F/H,JJA SA,"Gonesse, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489555218,2026-11-13
-linkedin,Data Analyst Retail,Senior Business Analyst,Alma,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4466075676,2026-11-13
-linkedin,Prévision des ventes,Demand & Supply Planner (F/H/NB),Maison Francis Kurkdjian,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490541586,2026-11-13
-linkedin,Demand Planner,Visual Merchandising Forecast & Supply Planner F/H,Christian Dior Couture,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482770559,2026-11-13
-linkedin,Data Analyst Retail,Consultant – Data Analyst,Sia,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4488925275,2026-11-13
-linkedin,Prévision des ventes,Conseiller Technique de Vente Plomberie H/F,La Plateforme du Bâtiment - Une marque de Saint-Gobain,"Nanterre, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4476681317,2026-11-13
-linkedin,Prévision des ventes,Pre-Sales / Sales Engineer,Alan,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490703585,2026-11-13
-linkedin,Prévision des ventes,Assistant·e Commercial·e ADV,Smart Impulse,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490723062,2026-11-13
-linkedin,Prévision des ventes,Vendeur Concepteur Cuisines Confirmé H/F,Cuisines AvivA,"Bry-sur-Marne, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490548300,2026-11-13
-linkedin,Prévision des ventes,Assistant·e Commercial·e ADV,Smart Impulse,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489555063,2026-11-13
-linkedin,Prévision des ventes,Concepteur Vendeur Cuisine,Darty,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4422904877,2026-11-13
-linkedin,Prévision des ventes,Assistant commercial / deviseur imprimerie numérique grand format (H/F),Exhibit Group,"Stains, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490716266,2026-11-13
-linkedin,Prévision des ventes,Conseiller Technique de Vente plomberie électricité/ Gros oeuvre menuiserie  H/F,La Plateforme du Bâtiment - Une marque de Saint-Gobain,"Boulogne-Billancourt, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4476673660,2026-11-13
-linkedin,Prévision des ventes,Senior Solution Consultant (Pre-sales) - French/Spanish Fluent (M/F),Ivalua,"Massy, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4438504647,2026-11-13
-linkedin,Demand Planner,Planificateur de la Demande - F/H,Air Liquide,"Saint-Ouen-l’Aumône, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490702629,2026-11-13
-linkedin,Demand Planner,Responsable optimisation des stocks,Speedy France,"Nanterre, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490552653,2026-11-13
-linkedin,Demand Planner,Advisory Consultant,OMP,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482498588,2026-11-13
-linkedin,Demand Planner,Responsable Supply Chain f/h,SBG Systems,"Carrières-sur-Seine, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489573038,2026-11-13
-linkedin,Demand Planner,Assistant Pilote Supply Chain - External Manufacturing (H/F) - Alternance,Devialet,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489553385,2026-11-13
-linkedin,Contrôleur de gestion retail,Global Controlling Manager H/F,Lacoste,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4473783441,2026-11-13
-linkedin,Contrôleur de gestion retail,CDI - Contrôleur de Gestion - Précieuses Manufactures - H/F/X,CHANEL,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489566222,2026-11-13
-linkedin,Contrôleur de gestion retail,Chef de département mode beauté F/H,Monoprix,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4464123530,2026-11-13
-indeed,Data Analyst Retail,HR Data Analyst Corporate / People Analytics (F/H),Scalian,"Neuilly-sur-Seine, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=7107bc4acadf6545,2026-11-13
-indeed,Prévision des ventes,Kinaxis Senior Solutions Consultant,4flow SE,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=c0b2311911b8c3d7,2026-11-13
-indeed,Prévision des ventes,Responsable Grands Comptes Nationaux Data Center F/H Paris,Rexel,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=c131e3bd88d33d14,2026-11-13
-hellowork,Demand Planner,Demand Planner Senior - Fhx H/F - Yoplait,,Boulogne-Billancourt - 92,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85453756.html,2026-11-13
-hellowork,Prévision des ventes,Alternant - Approvisionneur - Approvisionneuse - Gestionnaire des Stocks H/F - CBS Paris,,Paris 10e - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85470173.html,2026-11-13
-hellowork,Prévision des ventes,Super recruteur,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85467470.html,2026-11-13
-hellowork,Prévision des ventes,CDD - Marketplace Planner eu H/F - Lacoste,,Paris 16e - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85464712.html,2026-11-13
-hellowork,Prévision des ventes,Super recruteur,,Marly-la-Ville - 95,2026-11-13,https://www.hellowork.com/fr-fr/emplois/84393371.html,2026-11-13
-hellowork,Prévision des ventes,Ingénieur·e Commercial Aéronautique H/F - Safran,,Conflans-Sainte-Honorine - 78,2026-11-13,https://www.hellowork.com/fr-fr/emplois/80055827.html,2026-11-13
-hellowork,Prévision des ventes,Ingénieur Commercial H/F - Actual Talent,,Rungis - 94,2026-11-13,https://www.hellowork.com/fr-fr/emplois/78916458.html,2026-11-13
-hellowork,Prévision des ventes,E-Category Manager H/F - Maisons du Monde,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/80882454.html,2026-11-13
-hellowork,Prévision des ventes,Gestionnaire ADV International H/F - Fed Supply,,Paris 9e - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/84182825.html,2026-11-13
-hellowork,Prévision des ventes,Super recruteur,,Saint-Pierre-lès-Nemours - 77,2026-11-13,https://www.hellowork.com/fr-fr/emplois/84395297.html,2026-11-13
-hellowork,Prévision des ventes,Direction Commerciale - Financement B2b H/F - Siemens France,,Courbevoie - 92,2026-11-13,https://www.hellowork.com/fr-fr/emplois/80076386.html,2026-11-13
-hellowork,Prévision des ventes,International Sales Merchandiser - Espagne H/F - Etam,,Clichy - 92,2026-11-13,https://www.hellowork.com/fr-fr/emplois/84400019.html,2026-11-13
-hellowork,Prévision des ventes,Area Manager Travel Retail - CDI H/F - sisley,,Paris 8e - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85457584.html,2026-11-13
-hellowork,Prévision des ventes,Commercial - Secteur Alimentaire Épicérie H/F - LX FRANCE,,Thiais - 94,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85454547.html,2026-11-13
-hellowork,Prévision des ventes,CDD - Responsable de Zone Europe Hermès Parfum & Beauté H/F - Hermès,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85453893.html,2026-11-13
-hellowork,Prévision des ventes,Responsable de Production Électronique H/F - DLSI France,,Villebon-sur-Yvette - 91,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85453320.html,2026-11-13
-hellowork,Prévision des ventes,Data Analyst - Product Owner Data H/F - Collective Works,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85452557.html,2026-11-13
-hellowork,Prévision des ventes,Super recruteur,,Les Clayes-sous-Bois - 78,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85452285.html,2026-11-13
-hellowork,Prévision des ventes,Stage - Product Monetization Operations Intern M H/F - HelloFresh,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85444314.html,2026-11-13
-hellowork,Demand Planner,Supply Planner Confirmé Retail H/F - Señores,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85472680.html,2026-11-13
-hellowork,Demand Planner,Chef de Rayon Fruits et Légumes H/F - Monoprix,,Vincennes - 94,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85449164.html,2026-11-13
-hellowork,Contrôleur de gestion retail,"Contrôleur de Gestion Retail Senior H/F - LTD - Métiers du Tertiaire Technique, Fonctions Supports, Mode & Luxe",,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85439971.html,2026-11-13
-hellowork,Prévision des ventes,Data Scientist Supply Chain - IA H/F - Collective Works,,Paris - 75,2026-11-13,https://www.hellowork.com/fr-fr/emplois/85430713.html,2026-11-12
-linkedin,Prévision des ventes,Sales Analyst (Analyste des Ventes),Sony Europe,"Puteaux, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490756035,2026-11-14
-linkedin,Demand Planner,"NIQ Early Career Program: Alternance – Consultant Analytique programmes collaboratifs (disponibilité linéaire OSA, datasharing) F/H",NielsenIQ,"Bezons, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4472896177,2026-11-14
-linkedin,Data Analyst Retail,"Chargé(e) d'études Senior, Département Consumer & Retail, F/H",Groupe Ifop,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489588115,2026-11-14
-linkedin,Contrôleur de gestion retail,CDI - Contrôleur(se) de Gestion Achats & Supply Chain - Parfums Beauté - H/F/X,CHANEL,"Neuilly-sur-Seine, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4471955141,2026-11-14
-linkedin,Data Analyst Retail,Data Analyst | CDI | H/F,Eulidia,Greater Paris Metropolitan Region,2026-11-13,https://www.linkedin.com/jobs/view/4488945330,2026-11-14
-linkedin,Data Analyst Retail,Stagiaire Assistant(e) Category Manager Grande Distribution,Campari Group,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4474780961,2026-11-14
-linkedin,Prévision des ventes,Sales Engineer - End Customer,Axis Communications,Greater Paris Metropolitan Region,2026-11-13,https://www.linkedin.com/jobs/view/4481392162,2026-11-14
-linkedin,Prévision des ventes,Technico-commercial Itinérant Junior F/H,KEYENCE CORPORATION,"Bois-Colombes, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489588396,2026-11-14
-linkedin,Prévision des ventes,Ingénieur Technico-commercial Itinérant Junior F/H,KEYENCE CORPORATION,"Bois-Colombes, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489801025,2026-11-14
-linkedin,Demand Planner,Analyste Revenue Management & Planning Confirmé(e) (H/F),Upward,"Neuilly-sur-Seine, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4488968386,2026-11-14
-linkedin,Prévision des ventes,Consultant Solution Avant-Vente - PLM (F/H),Dassault Systèmes,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482795233,2026-11-14
-linkedin,Demand Planner,S&OP – Demand Management Specialist F/H,EDF,"Nanterre, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490752436,2026-11-14
-linkedin,Demand Planner,Gestionnaire ADV / Achats / Supply Chain H/F,Talents ADV-Supply,"Montigny-le-Bretonneux, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489597479,2026-11-14
-linkedin,Contrôleur de gestion retail,Chef d'équipe contrôleur de gestion national  H/F,ALDI France,"Villepinte, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4488948168,2026-11-14
-linkedin,Contrôleur de gestion retail,CDI - Responsable Cockpit Finance - Pilotage de la Marge (F/H/X),SEPHORA,"Neuilly-sur-Seine, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490780231,2026-11-14
-linkedin,Contrôleur de gestion retail,Directeur(trice) Retail France,Maisons du Monde,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490734843,2026-11-14
-linkedin,Contrôleur de gestion retail,KERING Financial Analyst,Kering,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490754842,2026-11-14
-linkedin,Contrôleur de gestion retail,Responsable Contrôle de Gestion H/F,Newrest,Greater Paris Metropolitan Region,2026-11-13,https://www.linkedin.com/jobs/view/4490761501,2026-11-14
-linkedin,Contrôleur de gestion retail,Chef de département mode beauté F/H,Monoprix,"Drancy, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4481613009,2026-11-14
-indeed,Contrôleur de gestion retail,Business Analyst/Contrôleur de gestion opérationnel TML en stage F/H,Monoprix,"Courbevoie, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=0e6d7f13c6bbb305,2026-11-14
-indeed,Prévision des ventes,Planificateur de la Demande - F/H,Air Liquide,"Saint-Ouen-l'Aumône, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=90cff4d47be486aa,2026-11-14
-indeed,Prévision des ventes,Data Scientist senior – Prévision de la demande et des ventes (Supply Chain) (IT) / Freelance,KUBE Partners S.L. - Pixie Services,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=1d887b37e94a3c30,2026-11-14
-indeed,Prévision des ventes,Comptable Sénior (H/F) CDD,Acushnet Company,"Montataire, HDF, France",2026-11-13,https://fr.indeed.com/viewjob?jk=6b6e7287860d9d5c,2026-11-14
-indeed,Prévision des ventes,S&OP – Demand Management Specialist F/H,Arabelle Solutions,"Nanterre, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=7d008442a63f4e2f,2026-11-14
-indeed,Prévision des ventes,Sales,checkmyguest,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=4a435477bdd574a6,2026-11-14
-indeed,Prévision des ventes,Alternance - Chargé(e) de comptes GMS,SARAYA EUROPE SAS,"Nanterre, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=9118920ce2960853,2026-11-14
-indeed,Prévision des ventes,Responsable de comptes GMS (H/F),SARAYA EUROPE SAS,"Nanterre, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=40d5bf4005c7f8bd,2026-11-14
-indeed,Prévision des ventes,Ingénieur commercial International H/F,SIPARTECH,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=b9761f4c98d15bed,2026-11-14
-indeed,Prévision des ventes,Responsable Comptable France H/F,Pest Control Partnership (France) SAS,"Paris, A8, France",2026-11-13,https://fr.indeed.com/viewjob?jk=6fabf43081d8fca4,2026-11-14
-linkedin,Contrôleur de gestion retail,"Senior Consultant – Consumer Goods, Retail & Luxury",Sia,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490728721,2026-11-15
-linkedin,Data Analyst Retail,Consultant Chef de Projet Data/BI Senior [H/F - Luxe/Retail - PARIS],Cenova,"Neuilly-sur-Seine, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489821581,2026-11-15
-linkedin,Prévision des ventes,Responsable Ventes Internes,RS France,"Beauvais, Hauts-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489802011,2026-11-15
-linkedin,Prévision des ventes,Technico-Commercial sédentaire,Belimo,"Boulogne-Billancourt, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4481344823,2026-11-15
-linkedin,Demand Planner,Stage 6 à 12 mois - Supply Chain / Gestion de projets (H/F),PHOENIX OCP,"St.-Ouen, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482843634,2026-11-15
-linkedin,Demand Planner,Materials Program Manager - BNSM,Bruker Daltonics,"Us, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4480066330,2026-11-15
-linkedin,Demand Planner,Stage 6 à 12 mois - Supply Chain / Gestion de projets (H/F),OCP Répartition,"St.-Ouen, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482858291,2026-11-15
-linkedin,Contrôleur de gestion retail,"RETAIL MERCHANDISING MANAGER EME, WOMEN RTW & SHOES",Celine,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482790285,2026-11-15
-indeed,Prévision des ventes,Responsable Ventes Internes,RS Group,"Beauvais, HDF, France",2026-11-13,https://fr.indeed.com/viewjob?jk=147334dd8b8dba82,2026-11-15
-linkedin,Prévision des ventes,Ingénieur Technico-commercial Itinérant Junior F/H,KEYENCE CORPORATION,"Bois-Colombes, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489801029,2026-11-16
-linkedin,Prévision des ventes,TECHNICO-COMMERCIAL SEDENTAIRE H/F - CHAMPIGNY (94),Sonepar France,"Champigny-sur-Marne, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489812145,2026-11-16
-linkedin,Prévision des ventes,Assistant de Ventes - Salons Vendôme H/F,Van Cleef & Arpels,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4481680581,2026-11-16
-linkedin,Demand Planner,STAGE - ASSISTANT.E DISTRIBUTION PLANNER LG (F/H/X) - FEVRIER 2026,Celine,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4473920330,2026-10-01
-linkedin,Data Analyst Retail,Responsable Pilotage de la Performance Opérations Groupe F/H,JCDecaux,"Plaisir, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489574990,2026-11-17
-linkedin,Data Analyst Retail,Data Analyst Confirmé - Looker / LookML (H/F),ALTEN,"Boulogne-Billancourt, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4488966363,2026-11-17
-linkedin,Prévision des ventes,Technico-commercial Itinérant Junior F/H,KEYENCE CORPORATION,"Bois-Colombes, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489800053,2026-11-17
-linkedin,Prévision des ventes,Responsable Technico-Commercial / Senior Technical Sales Manager (H/F),GE Vernova,"Massy, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489816052,2026-11-17
-linkedin,Prévision des ventes,Ingénieur commercial (formation technique) - (H/F) - CDI,MÉTIGA,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4491020153,2026-11-17
-linkedin,Demand Planner,Supply Chain & Production Planning Intern,HyLight,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490757587,2026-11-17
-linkedin,Demand Planner,Business Analyst/Contrôleur de gestion opérationnel TML en stage F/H,Monoprix,"Courbevoie, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489820883,2026-11-17
-linkedin,Demand Planner,Responsable Planification Industrielle Centrale & Capacités H/F,Polène Paris,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490741439,2026-11-17
-linkedin,Contrôleur de gestion retail,WOMEN LEATHER GOODS RETAIL MERCHANDISING MANAGER EME,Celine,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4482779535,2026-11-17
-linkedin,Contrôleur de gestion retail,Responsable de boutique (H/F) - Galeries Lafayette Haussmann,Jonak,"Paris, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4489837313,2026-11-17
-linkedin,Contrôleur de gestion retail,Responsable de Magasin H/F,Caroll,"Créteil, Île-de-France, France",2026-11-13,https://www.linkedin.com/jobs/view/4490759265,2026-11-17
 linkedin,Demand Planner,Stage Assistant(e) Category Manager Enseignes,Kellanova,"Boulogne-Billancourt, Île-de-France, France",,https://www.linkedin.com/jobs/view/4461168447,2026-09-29
 linkedin,Contrôleur de gestion retail,Chef de Secteur - GSB - H/F,Les Nouvelles Recrues - RPO recruiters collective,"Paris, Île-de-France, France",,https://www.linkedin.com/jobs/view/4462886288,2026-09-17
 linkedin,Data Analyst Retail,Web Analyst expérimenté H/F,NEXTON,"Paris, Île-de-France, France",,https://www.linkedin.com/jobs/view/4322692812,2026-09-15
