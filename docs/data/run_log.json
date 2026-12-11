@@ -1,25 +1,25 @@
 {
-  "last_run": "2026-12-10T20:58:31.019881+00:00",
+  "last_run": "2026-12-11T22:01:49.484030+00:00",
   "statuses": [
     {
       "source": "linkedin",
       "ok": true,
-      "count": 110,
+      "count": 70,
       "error": null
     },
     {
       "source": "indeed",
       "ok": true,
-      "count": 53,
+      "count": 57,
       "error": null
     },
     {
       "source": "hellowork",
       "ok": true,
-      "count": 41,
+      "count": 62,
       "error": null
     }
   ],
-  "total_jobs": 1444,
-  "fresh_jobs_today": 204
+  "total_jobs": 1408,
+  "fresh_jobs_today": 189
 }
