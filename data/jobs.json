@@ -1,6 +1,56 @@
 [
   {
     "source": "linkedin",
+    "search_keyword": "Data Analyst Retail",
+    "title": "CDI - Business Analyst (H/F)",
+    "company": "Parfums Christian Dior",
+    "location": "Paris, Île-de-France, France",
+    "date_posted": "2026-12-13",
+    "url": "https://www.linkedin.com/jobs/view/4449451886",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "linkedin",
+    "search_keyword": "Demand Planner",
+    "title": "Distribution Planner H/F",
+    "company": "Polène Paris",
+    "location": "Paris, Île-de-France, France",
+    "date_posted": "2026-12-13",
+    "url": "https://www.linkedin.com/jobs/view/4460101479",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "indeed",
+    "search_keyword": "Prévision des ventes",
+    "title": "Responsable Opérationnel de Boutique",
+    "company": "SPLASH 360",
+    "location": "Aulnay-sous-Bois, A8, France",
+    "date_posted": "2026-12-13",
+    "url": "https://fr.indeed.com/viewjob?jk=cc704b76317acd82",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "hellowork",
+    "search_keyword": "Prévision des ventes",
+    "title": "Super recruteur",
+    "company": "",
+    "location": "Les Clayes-sous-Bois - 78",
+    "date_posted": "2026-12-13",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85452285.html",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "hellowork",
+    "search_keyword": "Demand Planner",
+    "title": "Chef de Rayon Fruits et Légumes H/F - Monoprix",
+    "company": "",
+    "location": "Vincennes - 94",
+    "date_posted": "2026-12-13",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85449164.html",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "linkedin",
     "search_keyword": "Demand Planner",
     "title": "Planning & Demand Aggregation Manager OTC & Welness - Location : FR, BEL, or NL",
     "company": "Haleon",
@@ -31,7 +81,7 @@
   },
   {
     "source": "linkedin",
-    "search_keyword": "Demand Planner",
+    "search_keyword": "Data Analyst Retail",
     "title": "Retail & e-commerce allocator H/F",
     "company": "Polène Paris",
     "location": "Paris, Île-de-France, France",
@@ -81,7 +131,17 @@
   },
   {
     "source": "linkedin",
-    "search_keyword": "Contrôleur de gestion retail",
+    "search_keyword": "Data Analyst Retail",
+    "title": "Data Analyst Data & AI Senior - F/H - CDI",
+    "company": "Talan",
+    "location": "Paris, Île-de-France, France",
+    "date_posted": "2026-12-12",
+    "url": "https://www.linkedin.com/jobs/view/4500591314",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "source": "linkedin",
+    "search_keyword": "Data Analyst Retail",
     "title": "Contrôleur de Gestion Achats F/H",
     "company": "Plesio",
     "location": "Courbevoie, Île-de-France, France",
@@ -611,7 +671,7 @@
   },
   {
     "source": "linkedin",
-    "search_keyword": "Contrôleur de gestion retail",
+    "search_keyword": "Data Analyst Retail",
     "title": "Responsable contrôle de gestion retail",
     "company": "Groupement Mousquetaires",
     "location": "Bondoufle, Île-de-France, France",
@@ -6958,226 +7018,6 @@
     "date_posted": "2026-11-29",
     "url": "https://www.hellowork.com/fr-fr/emplois/85977673.html",
     "first_seen": "2026-11-28"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Demand Planner",
-    "title": "Forecaster - CDI - H/F",
-    "company": "Lagardère Travel Retail",
-    "location": "Levallois-Perret, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4459164396",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Prévision des ventes",
-    "title": "Architecte Avant-vente Microsoft D365 Business Central",
-    "company": "Prodware",
-    "location": "Paris, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4443913986",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "indeed",
-    "search_keyword": "Prévision des ventes",
-    "title": "BUSINESS DEVELOPPER / ACCOUNT EXECUTIVE IAM (F/H)",
-    "company": "Nexpublica",
-    "location": "Clichy, A8, France",
-    "date_posted": "2026-11-28",
-    "url": "https://fr.indeed.com/viewjob?jk=bfd2a4e0eef2312f",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Demand Planner",
-    "title": "CDD - Business Analyst H/F - Hermès",
-    "company": "",
-    "location": "Pantin - 93",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/85974904.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Gestionnaire Approvisionnements H/F - Randstad",
-    "company": "",
-    "location": "Villepinte - 93",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/84877975.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Assistant·e Retail Merchandiser - Stage Janvier 2027 H/F - Etam",
-    "company": "",
-    "location": "Clichy - 92",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/84902674.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Ingenieur Commercial Modernisation Hf H/F - HC Resources",
-    "company": "",
-    "location": "Villeneuve-la-Garenne - 92",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/84890521.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Business Developer Senior Design & Build - CDI H/F - Deskeo",
-    "company": "",
-    "location": "Paris 9e - 75",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/85954514.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Responsable Commercial France Foton H/F - Michael Page",
-    "company": "",
-    "location": "Roissy-en-France - 95",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/85948443.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Prévision des ventes",
-    "title": "Business Analyst Sales Force Effectiveness Sfe CDI - Paris la Défense H/F - Viatris",
-    "company": "",
-    "location": "Paris - 75",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/85947977.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Demand Planner",
-    "title": "Expert Logistique - Bilingue Anglais H/F - Dekra Personnel",
-    "company": "",
-    "location": "Saint-Ouen-sur-Seine - 93",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/85959036.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "hellowork",
-    "search_keyword": "Contrôleur de gestion retail",
-    "title": "Contrôleur de Gestion Senior Alimentaire H/F - Keyman",
-    "company": "",
-    "location": "Paris - 75",
-    "date_posted": "2026-11-28",
-    "url": "https://www.hellowork.com/fr-fr/emplois/71664462.html",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Prévision des ventes",
-    "title": "CONSEILLER DE VENTE SECTEUR BRICOLAGE /DECOUPE DE BOIS",
-    "company": "Bricomarché",
-    "location": "Provins, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4496032820",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Prévision des ventes",
-    "title": "Application Engineer Spare Parts",
-    "company": "Flowserve Corporation",
-    "location": "Guyancourt, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4495396297",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Prévision des ventes",
-    "title": "Ingénieur des ventes - Normandie - Ile de France Ouest",
-    "company": "GRUNDFOS",
-    "location": "Élancourt, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4443427137",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "source": "indeed",
-    "search_keyword": "Prévision des ventes",
-    "title": "VIE – HVDC (High-Voltage Direct Current) Sales Engineer – India",
-    "company": "Hitachi Energy",
-    "location": "Massy, A8, France",
-    "date_posted": "2026-11-28",
-    "url": "https://fr.indeed.com/viewjob?jk=df82dc8219f085b8",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "source": "indeed",
-    "search_keyword": "Prévision des ventes",
-    "title": "Supply Chain Strategy & Transformation Managing Consultant",
-    "company": "Groupe Talents Handicap",
-    "location": "Issy-les-Moulineaux, A8, France",
-    "date_posted": "2026-11-28",
-    "url": "https://fr.indeed.com/viewjob?jk=4bed06c29fed4d05",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Demand Planner",
-    "title": "Distribution Planner Junior",
-    "company": "CABAIA",
-    "location": "Paris, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4495356488",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Demand Planner",
-    "title": "Directeur.rice Fashion Operations Demand Planning",
-    "company": "CHANEL",
-    "location": "Paris, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4385297429",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Demand Planner",
-    "title": "Inventory Production Operations",
-    "company": "JD.COM",
-    "location": "Tournan-en-Brie, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4434775639",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Demand Planner",
-    "title": "Responsable Supply Chain Atelier de production F/H",
-    "company": "Thales",
-    "location": "Élancourt, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4462848083",
-    "first_seen": "2026-11-30"
-  },
-  {
-    "source": "linkedin",
-    "search_keyword": "Contrôleur de gestion retail",
-    "title": "Manager Strategy Retail & Consumer Product F/H",
-    "company": "Deloitte",
-    "location": "La Défense, Île-de-France, France",
-    "date_posted": "2026-11-28",
-    "url": "https://www.linkedin.com/jobs/view/4487311475",
-    "first_seen": "2026-11-30"
   },
   {
     "source": "linkedin",
