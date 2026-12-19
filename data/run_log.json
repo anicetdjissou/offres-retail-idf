@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-18T11:23:51.525806+00:00",
+  "last_run": "2026-12-19T10:50:20.014228+00:00",
   "statuses": [
     {
       "source": "linkedin",
       "ok": true,
-      "count": 60,
+      "count": 140,
       "error": null
     },
     {
       "source": "indeed",
       "ok": true,
-      "count": 56,
+      "count": 55,
       "error": null
     },
     {
@@ -20,6 +20,6 @@
       "error": "'Contrôleur de gestion retail': 403 Client Error: Forbidden for url: https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Contr%C3%B4leur+de+gestion+retail&l=%C3%8Ele-de-France&d=w&st=date&p=1"
     }
   ],
-  "total_jobs": 1336,
-  "fresh_jobs_today": 116
+  "total_jobs": 1355,
+  "fresh_jobs_today": 195
 }
